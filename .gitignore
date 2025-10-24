@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+.nomedia
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_credentials.cfg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup and temporary files
+*.tmp
+*.bak
+*.old
+*.swp
+
+# IDE configs
+.vscode/
+.idea/

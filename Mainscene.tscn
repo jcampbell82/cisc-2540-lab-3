@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://c3ck1iebgubf"]
+
+[ext_resource type="PackedScene" uid="uid://dsk6ctthsb6ga" path="res://offered numbers .tscn" id="1_0780w"]
+[ext_resource type="PackedScene" uid="uid://bvvne3h8ogkqc" path="res://hamburgericon.tscn" id="2_gci3r"]
+[ext_resource type="PackedScene" uid="uid://tq04xan0ahn0" path="res://buildingblocks.tscn" id="3_y02em"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lt3ud"]
+
+[node name="Background" type="Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = 206.0
+offset_top = 2.0
+offset_right = 824.0
+offset_bottom = 644.0
+color = Color(0.8214349, 0.5374961, 0.055241413, 1)
+
+[node name="Download" type="Sprite2D" parent="."]
+position = Vector2(-1599, 240)
+texture = SubResource("CompressedTexture2D_lt3ud")
+
+[node name="Node2D" parent="." instance=ExtResource("1_0780w")]
+position = Vector2(-339, -312)
+
+[node name="Hamburgericon" parent="." instance=ExtResource("2_gci3r")]
+position = Vector2(718, 5)
+
+[node name="Buildingblocks" parent="." instance=ExtResource("3_y02em")]
+position = Vector2(298, 311)
